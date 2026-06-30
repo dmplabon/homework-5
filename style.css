@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.header {
+    background-color: #0b2b63;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.hero-section {
+    background-color: #eaf2fa; 
+    padding: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-content h2 {
+    color: #123e7a;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.hero-content p, .hero-side p {
+    color: #333333;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-side {
+    padding-top: 45px;
+    padding-right: 20px;
+}
+
+.feature-box {
+    padding: 25px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid; 
+}
+
+.feature-box h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.feature-box p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.learn-box {
+    background-color: #eff6ee;
+    border-color: #4ca96a;
+}
+.learn-box h3 {
+    color: #359850;
+}
+
+.practice-box {
+    background-color: #fff6e8;
+    border-color: #f0a85d;
+}
+.practice-box h3 {
+    color: #e38827;
+}
+
+.improve-box {
+    background-color: #f5eff9;
+    border-color: #a47ac4;
+}
+.improve-box h3 {
+    color: #7b44a7;
+}
+
+.about-section {
+    background-color: #fdfaf0; 
+    padding: 40px 30px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-section h2 {
+    color: #123e7a;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.about-section p {
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.properties-list {
+    font-weight: bold;
+    margin-top: 15px !important;
+}
+
+.c-purple { color: #6a1b9a; }
+.c-teal { color: #00838f; }
+.c-orange { color: #ef6c00; }
+.c-blue { color: #1565c0; }
+.c-green { color: #2e7d32; }
+.c-red { color: #c62828; }
+.c-black { color: #000000; }
+
+.quote-box {
+    margin: 30px auto 0 auto;
+    padding: 20px;
+    border: 2px dashed #f5c483;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+.quote-box p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #111111;
+}
+
+.footer {
+    background-color: #0b2b63;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
